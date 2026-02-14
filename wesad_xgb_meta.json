@@ -1,0 +1,14 @@
+{
+  "features": [
+    "HRV_RMSSD",
+    "HRV_MeanNN",
+    "HRV_SDNN",
+    "HRV_LFHF",
+    "RSP_Rate_Mean"
+  ],
+  "thresholds": {
+    "t1": 0.043478261679410934,
+    "t2": 0.30000001192092896,
+    "t3": 0.5
+  }
+}
