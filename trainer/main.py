@@ -40,10 +40,11 @@ HOP_SEC = 15
 WIN_SAMPLES = RAW_SR * WIN_SEC
 HOP_SAMPLES = RAW_SR * HOP_SEC
 
-MODEL_STRESS = "wesad_xgb_stress.json"
-MODEL_EMO    = "wesad_xgb_emotion.json"
-META_PATH    = "wesad_xgb_meta.json"
-CALIB_PATH   = "wesad_xgb_stress_isotonic.joblib"
+MODEL_DIR    = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "models")
+MODEL_STRESS = os.path.join(MODEL_DIR, "wesad_xgb_stress.json")
+MODEL_EMO    = os.path.join(MODEL_DIR, "wesad_xgb_emotion.json")
+META_PATH    = os.path.join(MODEL_DIR, "wesad_xgb_meta.json")
+CALIB_PATH   = os.path.join(MODEL_DIR, "wesad_xgb_stress_isotonic.joblib")
 
 EMOTION_MAP = {0: "neutral", 1: "amused", 2: "stressed"}
 

@@ -1,7 +1,0 @@
-flet
-numpy
-scipy
-pandas
-scikit-learn
-tensorflow
-matplotlib
